@@ -74,3 +74,16 @@ Why it wins on the judge's criteria (competition.yaml):
 
 - Push to a new public GitHub repo under bountyprojext (created after
   2026-12-02T15:01:12Z), bundle transcripts, submit before 22:00 WIB.
+
+## RETEST (3 Dec 2026 ~17:30 WIB) — line changed
+- 8 new candidates + current improved line re-tested vs fresh field sample
+  with DeepSeek (pairwise), MiMo (rating), Gemini (verifier). Full detail:
+  `../RETEST_REPORT.md`.
+- Winner: **B3 — "My heating element took the day off. I'm just here to make the soup dizzy."**
+  (74 chars). DeepSeek 5/5 (margins 3,2,3,4,2), MiMo 9/10, Gemini SUBMIT
+  YES (fix-up batch; first call said NO — corroborated by DeepSeek 5/5 and
+  MiMo 9). Current improved line ("vibe") failed Gemini twice and lost
+  head-to-head vs the original, so it was replaced.
+- `repo/main.ts` updated to B3; `node main.ts` verified (/output/entry.txt
+  exactly B3, 74 chars); kit check 4 passed, only transcripts_present fails.
+- Not pushed to GitHub (parent's step).

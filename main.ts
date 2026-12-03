@@ -2,13 +2,13 @@
 // Bounty: u-bussines-alfie-the-microwave-s-best-excuse-d1275488
 // Writes one line (<= 280 chars) to /output/entry.txt.
 // Deterministic, no network, no environment secrets.
-// The line is the microwave's own deadpan excuse: it kept spinning
-// for three minutes and gained zero degrees — and calls that consistency.
+// The line is the microwave's own deadpan excuse: its heating element
+// took the day off, so it just makes the soup dizzy instead.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const ENTRY =
-  "Three minutes, eighteen rotations, zero degrees gained \u2014 I've decided heating is more of a vibe than a job.";
+  "My heating element took the day off. I'm just here to make the soup dizzy.";
 
 const outDir = process.env.OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
