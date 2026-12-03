@@ -8,7 +8,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const ENTRY =
-  "Three minutes, six rotations a minute, zero degrees gained \u2014 I call that consistency.";
+  "Three minutes, eighteen rotations, zero degrees gained \u2014 I've decided heating is more of a vibe than a job.";
 
 const outDir = process.env.OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
